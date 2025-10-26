@@ -1,0 +1,5 @@
+{
+  "name": "LongevityAI",
+  "description": "An AI-powered chatbot designed to evaluate longevity-related information and commercial supplements based on peer-reviewed scientific evidence, providing evidence strength scores and conversational summaries with cited sources.",
+  "requestFramePermissions": []
+}
